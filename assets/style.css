@@ -1094,3 +1094,5 @@ section{position:relative}
 }
 @media(max-width:900px){.duo .tag{font-size:.66rem!important}}
 @media(max-width:700px){.mosaic figcaption,.mosaic .tag,.tag{font-size:max(1em,.66rem)}}
+
+@media(max-width:900px),(hover:none){.peek{display:none!important}}
