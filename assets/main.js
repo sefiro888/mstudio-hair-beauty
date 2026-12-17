@@ -222,12 +222,7 @@
       b.addEventListener('mouseleave',()=>{b.style.transform=''});
     });
 
-    // vista previa flotante en servicios
-    const pimg=$('img',peek);
-    $$('.svc[data-img]').forEach(s=>{
-      s.addEventListener('mouseenter',()=>{pimg.src=s.dataset.img;if(!peekOn){px=mx;py=my}peekOn=true;peek.classList.add('on')});
-      s.addEventListener('mouseleave',()=>{peekOn=false;peek.classList.remove('on')});
-    });
+    // (vista previa flotante de servicios eliminada: tapaba el contenido)
 
     // parallax del banner de portada
     const hero=$('.hero'), cols=$('.reel-cols');
